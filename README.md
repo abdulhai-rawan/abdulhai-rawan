@@ -3,9 +3,6 @@
 ## 👋 Hello, I'm Abdul Hai!  
 Experienced software engineer with over 5 years of expertise, specializing in **JavaScript technologies**. I've had the privilege of contributing to innovative projects, building robust solutions, and collaborating with diverse teams to deliver impactful results. My focus is on creating scalable, efficient, and maintainable applications for web and mobile platforms.  
 
-## 📚 Sharing Knowledge  
-I believe in giving back to the developer community. Whether through contributions, mentoring, or sharing insights, I aim to empower others in their journey.
-
 ## 🛠️ Technologies & Tools  
 ![](https://img.shields.io/badge/Code-JavaScript-informational?style=flat&color=informational&logo=javascript)
 ![](https://img.shields.io/badge/Code-React-informational?style=flat&color=informational&logo=react)
