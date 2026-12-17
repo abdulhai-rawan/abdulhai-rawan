@@ -10,14 +10,14 @@ I build web applications with **TypeScript** and **C#**. I’m especially intere
 
 ## Selected work
 
-**Nuskha** · `Next.js` `PostgreSQL`  
-Doctors can write prescriptions in two languages and preview the printed page as they type.
+**[Torque Oil](https://mail.torqueoil.com/)** · `Product catalog`  
+Visitors can explore engine oils and contact Torque Oil about becoming a distributor.
 
-**[Supreme Ride](https://abdulhai-rawan.vercel.app/projects/supremeridegroup)** · `Next.js` `Prisma`  
-A chauffeur booking platform where customers can sign in and manage their reservations.
+**[Zaak Constructions](https://zaakconstructions.com/)** · `Project gallery`  
+Homeowners can browse completed renovations and request a free estimate.
 
-**E-commerce** · `Next.js` `MySQL`  
-Staff manage the [storefront](https://github.com/abdulhai-rawan/next-ecommerce-store) catalog through a separate [admin dashboard](https://github.com/abdulhai-rawan/next-ecommerce-admin).
+**[Supreme Ride](https://supreme-ride.com/)** · `Online booking`  
+Travelers can book a chauffeur for airport transfers, hourly trips, and special events.
 
 ## Toolkit
 
