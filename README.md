@@ -1,19 +1,22 @@
-[![Header](https://raw.githubusercontent.com/abdulhai-rawan/abdulhai-rawan-profile/refs/heads/main/github-banner-image.png "Header")](https://github.com/abdulhai-rawan)
+[![Abdul Hai Rawan — Full-stack developer](./github-banner-image.png)](https://abdulhai-rawan.vercel.app/)
 
-## 👋 Hello, I'm Abdul Hai!  
-Experienced software engineer with over 5 years of expertise, specializing in **JavaScript technologies**. I've had the privilege of contributing to innovative projects, building robust solutions, and collaborating with diverse teams to deliver impactful results. My focus is on creating scalable, efficient, and maintainable applications for web and mobile platforms.  
+I’m a software developer at **Maiwand University** in Kabul, Afghanistan. I build web apps for universities and clinics, and I enjoy making the same form feel natural in both Dari and English.
 
-## 🛠️ Technologies & Tools  
-![](https://img.shields.io/badge/Code-JavaScript-informational?style=flat&color=informational&logo=javascript)
-![](https://img.shields.io/badge/Code-React-informational?style=flat&color=informational&logo=react)
-![](https://img.shields.io/badge/Code-TypeScript-informational?style=flat&color=informational)
-![](https://img.shields.io/badge/Code-Vue-informational?style=flat&color=informational&logo=vue.js)
-![](https://img.shields.io/badge/Code-EcmaScript-informational?style=flat&color=informational)
-![](https://img.shields.io/badge/Code-Node-informational?style=flat&color=informational&logo=node.js)
-![](https://img.shields.io/badge/Tool-Webpack-informational?style=flat&color=warning&logo=webpack)
-![](https://img.shields.io/badge/Tool-Jest-informational?style=flat&color=warning&logo=jest)
-![](https://img.shields.io/badge/Tool-SCSS-informational?style=flat&color=warning&logo=sass)
-![](https://img.shields.io/badge/Tool-Docker-informational?style=flat&color=warning&logo=docker)
+[Portfolio](https://abdulhai-rawan.vercel.app/) · [More projects](https://abdulhai-rawan.vercel.app/projects) · [Email me](mailto:abdulhairawan.dev@gmail.com)
 
-## 📊 GitHub Stats  
-[![Abdul Hai Rawan's GitHub Stats](https://github-readme-stats.vercel.app/api?username=abdulhai-rawan&theme=dark&count_private=true)](https://github.com/anuraghazra/github-readme-stats)  
+## Selected work
+
+**Rahe Abrishum University** · [Website](https://raheabreshum.edu.af/) · [Library](https://library.raheabreshum.edu.af/)  
+I built the university’s public website and a digital library with a right-to-left Dari interface.
+
+**Nuskha** · Prescription software  
+I’m building a bilingual editor that lets doctors see how a prescription will print as they write it.
+
+**E-commerce platform** · [Store](https://github.com/abdulhai-rawan/next-ecommerce-store) · [Admin](https://github.com/abdulhai-rawan/next-ecommerce-admin)  
+I built two Next.js apps that share a product catalog so staff can manage what shoppers see.
+
+## Tech stack
+
+**UI** · TypeScript, React, Next.js, Tailwind CSS  
+**Backend** · C#, ASP.NET Core, Node.js, Prisma  
+**Databases** · PostgreSQL, SQL Server, MySQL
