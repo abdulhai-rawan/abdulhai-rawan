@@ -1,22 +1,26 @@
 [![Abdul Hai Rawan — Full-stack developer](./github-banner-image.png)](https://abdulhai-rawan.vercel.app/)
 
-I’m a software developer at **Maiwand University** in Kabul, Afghanistan. I build web apps for universities and clinics, and I enjoy making the same form feel natural in both Dari and English.
+<p align="center">
+  <strong><a href="https://abdulhai-rawan.vercel.app/">Portfolio</a></strong> &nbsp; · &nbsp;
+  <strong><a href="https://abdulhai-rawan.vercel.app/projects">Projects</a></strong> &nbsp; · &nbsp;
+  <strong><a href="mailto:abdulhairawan.dev@gmail.com">Email me</a></strong>
+</p>
 
-[Portfolio](https://abdulhai-rawan.vercel.app/) · [More projects](https://abdulhai-rawan.vercel.app/projects) · [Email me](mailto:abdulhairawan.dev@gmail.com)
+I build web applications with **TypeScript** and **C#**. I’m especially interested in multilingual interfaces and how layouts change when the reading direction flips.
 
 ## Selected work
 
-**Rahe Abrishum University** · [Website](https://raheabreshum.edu.af/) · [Library](https://library.raheabreshum.edu.af/)  
-I built the university’s public website and a digital library with a right-to-left Dari interface.
+**Nuskha** · `Next.js` `PostgreSQL`  
+Doctors can write prescriptions in two languages and preview the printed page as they type.
 
-**Nuskha** · Prescription software  
-I’m building a bilingual editor that lets doctors see how a prescription will print as they write it.
+**[Supreme Ride](https://abdulhai-rawan.vercel.app/projects/supremeridegroup)** · `Next.js` `Prisma`  
+A chauffeur booking platform where customers can sign in and manage their reservations.
 
-**E-commerce platform** · [Store](https://github.com/abdulhai-rawan/next-ecommerce-store) · [Admin](https://github.com/abdulhai-rawan/next-ecommerce-admin)  
-I built two Next.js apps that share a product catalog so staff can manage what shoppers see.
+**E-commerce** · `Next.js` `MySQL`  
+Staff manage the [storefront](https://github.com/abdulhai-rawan/next-ecommerce-store) catalog through a separate [admin dashboard](https://github.com/abdulhai-rawan/next-ecommerce-admin).
 
-## Tech stack
+## Toolkit
 
-**UI** · TypeScript, React, Next.js, Tailwind CSS  
-**Backend** · C#, ASP.NET Core, Node.js, Prisma  
-**Databases** · PostgreSQL, SQL Server, MySQL
+**Frontend** · React, Next.js, Tailwind CSS  
+**Backend** · ASP.NET Core, Node.js, Prisma  
+**Data** · PostgreSQL, SQL Server, MySQL
